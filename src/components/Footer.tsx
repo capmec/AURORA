@@ -2,7 +2,7 @@ import { FaInstagram, FaWhatsapp } from 'react-icons/fa'
 
 export function Footer() {
 	return (
-		<footer className='w-full bg-white py-4'>
+		<footer className='w-full  py-4'>
 			<div className='max-w-7xl mx-auto px-4'>
 				<div className='flex items-center justify-center gap-4'>
 					<p className='text-gray-600 text-sm'>
