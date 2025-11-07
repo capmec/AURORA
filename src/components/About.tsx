@@ -14,25 +14,28 @@ export function About() {
 					</div>
 					<div className='p-8 flex flex-col justify-center'>
 						<div className='space-y-6'>
-							<h2 className='text-4xl font-bold text-white mb-4'>
+							<h2 className='text-2xl font-bold text-white mb-4'>
 								Cinthia Alves Prais
 							</h2>
 							<p className='text-lg text-gray-200'>
-								Sou psicóloga, mentora e facilitadora de processos emocionais,
-								dedicada há mais de 25 anos a ajudar mulheres a se reconectarem
-								consigo mesmas, resgatarem sua autoestima e transformarem suas
-								relações de dentro para fora. Minha missão é criar espaços de
-								acolhimento e despertar, onde cada mulher possa reconhecer sua
-								força e reescrever sua própria história.
+								é psicóloga, especialista em Terapia Cognitivo-Comportamental,
+								Psicologia da Saúde, Neurociência Comportamental e Terapia
+								Somática. Possui ainda formações em Segurança Psicológica,
+								Professional, Personal and Life Coaching (SBC) e em Wellness and
+								Health Coaching (Wellcoaches - Institute of Coaching Harvard
+								University).
 							</p>
 							<p className='text-lg text-gray-200'>
-								Minha atuação clínica e como facilitadora de grupos me permitiu
-								acompanhar centenas de pessoas em momentos de transição, cura e
-								autodescoberta. Me especializei em Terapia Somática,
-								Neurociência do Comportamento, Terapia Cognitivo-Comportamental,
-								Mudança de Hábitos e Qualidade de Vida, sempre trazendo
-								abordagens que unem ciência e sensibilidade para promover
-								mudanças reais e duradouras.
+								Com 25 anos de experiência, desenvolveu programas inovadores de
+								saúde mental, inteligência emocional e liderança em
+								organizações, gerando resultados em engajamento, bem-estar e
+								segurança psicológica. É membro da Academia Europeia de Alta
+								Gestão e embaixadora do Movimento Maio Humanizado.
+							</p>
+							<p className='text-lg text-gray-200'>
+								Atualmente produz cursos e conteúdos para UolEdtech, é
+								escritora, palestrante, mentora de lideranças e consultora em
+								saúde emocional e social no trabalho.
 							</p>
 						</div>
 						<div className='flex items-center justify-end gap-4 mt-6'>
